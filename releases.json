@@ -529,6 +529,24 @@
       "package": "net.softm.startnavi.poweron",
       "releases": [
         {
+          "version": "1.4.0.003",
+          "code": 155,
+          "label": "v155 오류 수정 테스트",
+          "date": "2026-12-02",
+          "registeredAt": "2026-12-02T18:09:33+09:00",
+          "type": "test",
+          "minAndroid": "7.0",
+          "file": "https://github.com/softm/apks/releases/download/poweron-155-crashfix-test-20261202/poweron-155-crashfix-test-20261202.apk",
+          "bytes": 31654746,
+          "sha256": "9bf384cdab7c57b0ed21a6ec89470a3a58739419c46f7c56e4806a469e0ac06d",
+          "notes": [
+            "MainActivity 새 Intent 처리 중 SavedState 중복 복원 오류 수정",
+            "부팅 자동실행 시 ConnectService 포그라운드 전환 지연 수정",
+            "TMAP 목적지 실행의 SDK 메모리 고갈 경로를 직접 route URI로 변경",
+            "정식 배포 전 직접 설치 확인용 테스트 APK"
+          ]
+        },
+        {
           "version": "1.4.0.000",
           "code": 151,
           "label": "t151",
