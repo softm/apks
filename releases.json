@@ -614,6 +614,31 @@
           ]
         }
       ]
+    },
+    {
+      "id": "homecare",
+      "name": "돌봄한눈",
+      "description": "요양원·주야간보호·방문요양 기관 검색과 상담 수신함",
+      "package": "net.softm.care.homecare",
+      "releases": [
+        {
+          "version": "1.0.13",
+          "code": 15,
+          "label": "homecare-15",
+          "date": "2026-12-14",
+          "registeredAt": "2026-12-14T03:00:00+09:00",
+          "type": "release",
+          "minAndroid": "7.0",
+          "file": "https://softm.github.io/apks/downloads/homecare-15-release.apk",
+          "bytes": 6342750,
+          "sha256": "ff510cfc8818b722272f997d20fabbcb982560274ea86979fd06b3ad2b1b8a6a",
+          "notes": [
+            "기관 상담 수신함과 앱 사용 중 새 상담 알림을 제공합니다.",
+            "알림에서 수신함으로 바로 이동합니다.",
+            "GitHub Actions 서명 Release를 Android 14 전용 기기에서 설치 검증했습니다."
+          ]
+        }
+      ]
     }
   ]
 }
