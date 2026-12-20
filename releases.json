@@ -622,6 +622,24 @@
       "package": "net.softm.care.homecare",
       "releases": [
         {
+          "version": "1.0.17",
+          "code": 19,
+          "label": "homecare-19",
+          "date": "2026-12-20",
+          "registeredAt": "2026-12-20T22:52:00+09:00",
+          "type": "release",
+          "minAndroid": "7.0",
+          "file": "https://softm.github.io/apks/downloads/homecare-19-release.apk",
+          "bytes": 6344990,
+          "sha256": "b352f5fa7d36cb86d63eb0c769dbc28ac2b228e659e6dd508c73c0c4869ff1ff",
+          "notes": [
+            "상단 상태바 숨김, 하단 홈·뒤로가기 시스템 버튼 유지",
+            "네이버지도 길찾기 링크 오류 수정 및 웹 길안내 대체 연결",
+            "돌봄한눈 하단·전면광고 중지, 종료 팝업에 개발자 다른 앱보기 추가",
+            "서명된 GitHub Actions APK (실기기 검증 전)"
+          ]
+        },
+        {
           "version": "1.0.13",
           "code": 15,
           "label": "homecare-15",
