@@ -622,6 +622,23 @@
       "package": "net.softm.care.homecare",
       "releases": [
         {
+          "version": "1.0.18",
+          "code": 20,
+          "label": "homecare-20",
+          "date": "2026-12-20",
+          "registeredAt": "2026-12-20T23:17:00+09:00",
+          "type": "release",
+          "minAndroid": "7.0",
+          "file": "https://softm.github.io/apks/downloads/homecare-20-release.apk",
+          "bytes": 6345002,
+          "sha256": "48ebb0ded60e0fb0145ae4b40e68c4b2c993a3637c26ebbddb798e7ad1e13cc2",
+          "notes": [
+            "네이버지도 앱 미설치 시 네이버 웹 길찾기로 연결",
+            "기존 전체화면·하단 시스템 내비게이션·종료 광고 설정 유지",
+            "GitHub Actions 서명 Release APK (실기기 검증 전)"
+          ]
+        },
+        {
           "version": "1.0.17",
           "code": 19,
           "label": "homecare-19",
